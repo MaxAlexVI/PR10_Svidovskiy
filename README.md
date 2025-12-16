@@ -1,4 +1,4 @@
-<img width="1661" height="696" alt="image" src="https://github.com/user-attachments/assets/fcf312aa-761b-41c1-a951-d91b5c05ae05" /><img width="285" height="638" alt="image" src="https://github.com/user-attachments/assets/ea36e8dc-0d99-4a6e-8f92-9cb1e9772020" /># Практическое занятие 10. JWT-аутентификация: создание и проверка токенов. Middleware для авторизации
+# Практическое занятие 10. JWT-аутентификация: создание и проверка токенов. Middleware для авторизации
 # Свидовский М.А. ЭФМО-01-25
 
 ## Структура проекта
@@ -19,7 +19,7 @@
 
 ## 403 для user на /admin/stats
 
-![Uploading image.png…]()
+<img width="1661" height="696" alt="image" src="https://github.com/user-attachments/assets/fcf312aa-761b-41c1-a951-d91b5c05ae05" />
 
 
 
